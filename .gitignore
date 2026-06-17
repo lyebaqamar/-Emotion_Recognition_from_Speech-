@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Flask
+instance/
+.webassets-cache
+
+# Logs
+*.log
+app.log
+*.log.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Audio Files (temporary uploads)
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Models (if stored locally)
+*.h5
+*.pkl
+*.pth
+*.pb
+models/saved/*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.bak
+
+# Temporary files
+*.tmp
+tempCodeRunnerFile.*
+.temp
+temp/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node/npm (if frontend tools added)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Misc
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
